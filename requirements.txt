@@ -1,0 +1,9 @@
+torch 
+torchvision
+transformers
+sentencepiece
+git+https://github.com/facebookresearch/segment-anything.git
+opencv-python 
+matplotlib
+Pillow 
+gradio
